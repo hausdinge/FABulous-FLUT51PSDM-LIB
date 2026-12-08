@@ -68,8 +68,8 @@ matrix connections independent of those selectors.
 | Output selectors | 16 x 2:1 (two per BEL) |
 | Matrix connections, including fixed connections | 2,537 |
 | Switch configuration bits | 750 |
-| BEL configuration bits | 338 (8 x 42 + 2 for MUX8LUT) |
-| Total tile configuration bits | 1,088 |
+| BEL configuration bits | 354 (8 x 44 + 2 for MUX8LUT) |
+| Total tile configuration bits | 1,104 |
 | Connections removed relative to b64x16_a48x16 | 192 |
 | Switch bits saved relative to b64x16_a48x16 | 24 |
 
