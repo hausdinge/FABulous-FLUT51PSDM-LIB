@@ -419,28 +419,6 @@
             "Y": [ 15 ]
           }
         },
-        "mux_09": {
-          "hide_name": 0,
-          "type": "mux21",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": 1,
-            "src": "../../common/FLUT51PSDM_architecture.v:284.11-284.59"
-          },
-          "port_directions": {
-            "A": "input",
-            "B": "input",
-            "S": "input",
-            "Y": "output"
-          },
-          "connections": {
-            "A": [ "0" ],
-            "B": [ 68 ],
-            "S": [ "1" ],
-            "Y": [ 78 ]
-          }
-        },
         "mux_10": {
           "hide_name": 0,
           "type": "mux21",
@@ -458,7 +436,7 @@
           },
           "connections": {
             "A": [ 15 ],
-            "B": [ 78 ],
+            "B": [ 68 ],
             "S": [ 53 ],
             "Y": [ 11 ]
           }
@@ -479,7 +457,7 @@
             "Y": "output"
           },
           "connections": {
-            "A": [ 78 ],
+            "A": [ 68 ],
             "B": [ 7 ],
             "S": [ 54 ],
             "Y": [ 64 ]
@@ -501,7 +479,7 @@
             "Y": "output"
           },
           "connections": {
-            "A": [ 79 ],
+            "A": [ 78 ],
             "B": [ 75 ],
             "S": [ 55 ],
             "Y": [ 13 ]
@@ -523,7 +501,7 @@
             "Y": "output"
           },
           "connections": {
-            "A": [ 79 ],
+            "A": [ 78 ],
             "B": [ 75 ],
             "S": [ 56 ],
             "Y": [ 65 ]
@@ -588,7 +566,7 @@
           "connections": {
             "A": [ 75 ],
             "B": [ 77 ],
-            "Y": [ 79 ]
+            "Y": [ 78 ]
           }
         }
       },
@@ -824,7 +802,7 @@
         },
         "conn": {
           "hide_name": 0,
-          "bits": [ 70, 71, 76, 77, 15, 79, 78, 64, 65 ],
+          "bits": [ 70, 71, 76, 77, 15, 78, 68, 64, 65 ],
           "attributes": {
             "src": "../../common/FLUT51PSDM_architecture.v:250.16-250.20"
           }
