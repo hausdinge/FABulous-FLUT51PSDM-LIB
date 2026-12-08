@@ -174,11 +174,12 @@ endmodule
     CFG_AY5_MUX=38,
     CFG_AQ5_MUX=39,
     CFG_SELECT_AS_DATA_MUX=40,
-    CFG_SET_NORESET=41
+    CFG_SET_NORESET=41,
+    CFG_FF0_ALWAYS_EN=42
 
 *)
 module FLUT51PSDM_architecture #(
-    parameter integer NoConfigBits = 42
+    parameter integer NoConfigBits = 43
 ) (
     input wire A0,
     input wire A1,
@@ -216,6 +217,7 @@ module FLUT51PSDM_architecture #(
     wire AQ5_MUX;
     wire SELECT_AS_DATA_MUX;
     wire SET_NORESET; 
+    wire FF0_ALWAYS_EN;
 
     assign init_row0 = ConfigBits[7:0];
     assign init_row1 = ConfigBits[15:8];
@@ -231,6 +233,7 @@ module FLUT51PSDM_architecture #(
     assign AQ5_MUX = ConfigBits[39];
     assign SELECT_AS_DATA_MUX = ConfigBits[40];
     assign SET_NORESET = ConfigBits[41];
+    assign FF0_ALWAYS_EN = ConfigBits[42];
 
     wire q0;
     wire q1;
@@ -242,6 +245,7 @@ module FLUT51PSDM_architecture #(
     wire fg5;
 
     wire [8:0] conn;
+    wire ff0_en = EN | FF0_ALWAYS_EN;
 
     LUT_MEM_8x4 u_lut_mem_8x4 (
         .A0(A0),
@@ -280,7 +284,7 @@ module FLUT51PSDM_architecture #(
         .clk(UserCLK),
         .rst(SR),
         .rst_value(SET_NORESET),
-        .en(EN),
+        .en(ff0_en),
         .D(conn[7]),
         .Q(AQ4)
     );
