@@ -273,7 +273,7 @@ module FLUT51PSDM_architecture #(
     mux21 mux_07 (.A(g4), .B(conn[2]), .S(fg5), .Y(conn[4])); 
     assign Co = conn[4];
     xor21 xor_08 (.A(fg5), .B(conn[3]), .Y(conn[5]));
-    mux21 mux_09 (.A(1'b0), .B(f4), .S(1'b1), .Y(conn[6]));
+    assign conn[6] = f4;
     mux21 mux_10 (.A(conn[4]), .B(conn[6]), .S(AY4_MUX), .Y(AY4));
     mux21 mux_11 (.A(conn[6]), .B(AX), .S(AQ4_MUX), .Y(conn[7]));
     sync_ff ff0 (
