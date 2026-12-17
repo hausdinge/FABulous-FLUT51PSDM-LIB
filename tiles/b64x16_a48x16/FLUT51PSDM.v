@@ -5,7 +5,7 @@ module FLUT51PSDM
 `endif
         parameter MaxFramesPerCol=20,
         parameter FrameBitsPerRow=32,
-        parameter NoConfigBits=1120
+        parameter NoConfigBits=1128
     )
     (
  //N
@@ -1727,7 +1727,7 @@ FLUT51PSDM_architecture Inst_LA_FLUT51PSDM_architecture (
     .AQ5(LA_AQ5),
     .Co(LA_Co),
     .UserCLK(UserCLK),
-    .ConfigBits(ConfigBits[43-1:0])
+    .ConfigBits(ConfigBits[44-1:0])
 );
 
 FLUT51PSDM_architecture Inst_LB_FLUT51PSDM_architecture (
@@ -1746,7 +1746,7 @@ FLUT51PSDM_architecture Inst_LB_FLUT51PSDM_architecture (
     .AQ5(LB_AQ5),
     .Co(LB_Co),
     .UserCLK(UserCLK),
-    .ConfigBits(ConfigBits[86-1:43])
+    .ConfigBits(ConfigBits[88-1:44])
 );
 
 FLUT51PSDM_architecture Inst_LC_FLUT51PSDM_architecture (
@@ -1765,7 +1765,7 @@ FLUT51PSDM_architecture Inst_LC_FLUT51PSDM_architecture (
     .AQ5(LC_AQ5),
     .Co(LC_Co),
     .UserCLK(UserCLK),
-    .ConfigBits(ConfigBits[129-1:86])
+    .ConfigBits(ConfigBits[132-1:88])
 );
 
 FLUT51PSDM_architecture Inst_LD_FLUT51PSDM_architecture (
@@ -1784,7 +1784,7 @@ FLUT51PSDM_architecture Inst_LD_FLUT51PSDM_architecture (
     .AQ5(LD_AQ5),
     .Co(LD_Co),
     .UserCLK(UserCLK),
-    .ConfigBits(ConfigBits[172-1:129])
+    .ConfigBits(ConfigBits[176-1:132])
 );
 
 FLUT51PSDM_architecture Inst_LE_FLUT51PSDM_architecture (
@@ -1803,7 +1803,7 @@ FLUT51PSDM_architecture Inst_LE_FLUT51PSDM_architecture (
     .AQ5(LE_AQ5),
     .Co(LE_Co),
     .UserCLK(UserCLK),
-    .ConfigBits(ConfigBits[215-1:172])
+    .ConfigBits(ConfigBits[220-1:176])
 );
 
 FLUT51PSDM_architecture Inst_LF_FLUT51PSDM_architecture (
@@ -1822,7 +1822,7 @@ FLUT51PSDM_architecture Inst_LF_FLUT51PSDM_architecture (
     .AQ5(LF_AQ5),
     .Co(LF_Co),
     .UserCLK(UserCLK),
-    .ConfigBits(ConfigBits[258-1:215])
+    .ConfigBits(ConfigBits[264-1:220])
 );
 
 FLUT51PSDM_architecture Inst_LG_FLUT51PSDM_architecture (
@@ -1841,7 +1841,7 @@ FLUT51PSDM_architecture Inst_LG_FLUT51PSDM_architecture (
     .AQ5(LG_AQ5),
     .Co(LG_Co),
     .UserCLK(UserCLK),
-    .ConfigBits(ConfigBits[301-1:258])
+    .ConfigBits(ConfigBits[308-1:264])
 );
 
 FLUT51PSDM_architecture Inst_LH_FLUT51PSDM_architecture (
@@ -1860,7 +1860,7 @@ FLUT51PSDM_architecture Inst_LH_FLUT51PSDM_architecture (
     .AQ5(LH_AQ5),
     .Co(LH_Co),
     .UserCLK(UserCLK),
-    .ConfigBits(ConfigBits[344-1:301])
+    .ConfigBits(ConfigBits[352-1:308])
 );
 
 MUX8LUT_frame_config_mux Inst_MUX8LUT_frame_config_mux (
@@ -1877,7 +1877,7 @@ MUX8LUT_frame_config_mux Inst_MUX8LUT_frame_config_mux (
     .M_AD(M_AD),
     .M_AH(M_AH),
     .M_EF(M_EF),
-    .ConfigBits(ConfigBits[346-1:344])
+    .ConfigBits(ConfigBits[354-1:352])
 );
 
 FLUT51PSDM_switch_matrix Inst_FLUT51PSDM_switch_matrix (
@@ -2455,8 +2455,8 @@ FLUT51PSDM_switch_matrix Inst_FLUT51PSDM_switch_matrix (
     .OSELBEG13(OSELBEG[13]),
     .OSELBEG14(OSELBEG[14]),
     .OSELBEG15(OSELBEG[15]),
-    .ConfigBits(ConfigBits[1120-1:346]),
-    .ConfigBits_N(ConfigBits_N[1120-1:346])
+    .ConfigBits(ConfigBits[1128-1:354]),
+    .ConfigBits_N(ConfigBits_N[1128-1:354])
 );
 
 endmodule
